@@ -3,7 +3,7 @@ description: >-
   A practical corporate finance study guide for builders and IB interview candidates
   — covering WACC, FCF, capital structure, valuation, and M&A.
 baseurl: "/corporate-finance-guide"
-url: "https://cliffweng.github.io"
+url: "https://cliffweng.com"
 
 remote_theme: just-the-docs/just-the-docs
 
